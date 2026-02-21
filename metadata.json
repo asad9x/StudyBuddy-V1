@@ -1,0 +1,7 @@
+{
+  "name": "Remix: StudyBuddy",
+  "description": "An AI-powered study assistant. Upload your course materials or use the power of Google Search, and StudyBuddy will help you understand concepts, generate summaries, and answer your questions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
